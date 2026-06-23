@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "308771494309",
+    "project_id": "foodhubegyptpro",
+    "storage_bucket": "foodhubegyptpro.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:308771494309:android:d0e868f50b8e35f179b04c",
+        "android_client_info": {
+          "package_name": "com.example.foodhub_egypt_pro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAaZ8hbda43PealEPj6odDwi3g3mWSP_LA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
